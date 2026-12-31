@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Network Motifs and include the revision you used."
+type: software
+title: "Network Motifs"
+authors:
+  - family-names: Oak
+    given-names: Nick
+repository-code: "https://github.com/btw-research/network-motifs"
+abstract: "Serial R subsampling and replay of wedges, triangles and three-stars in simple undirected networks, with a standalone C++17 counter and Lean proofs of the counting identities."
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"

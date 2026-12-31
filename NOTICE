@@ -1,0 +1,51 @@
+Network Motifs
+Copyright 2026 Nick Oak
+Developed with OpenAI Codex.
+
+Software
+
+The original code in src/, examples/, tests/, formal/ and experiments/,
+including software configuration and code snippets in the documentation,
+is source-available under the PolyForm Noncommercial
+License 1.0.0. See LICENSE for the full terms.
+
+Permitted purposes include any noncommercial purpose and use by any
+charitable organization, educational institution, public research
+organization, public safety or health organization, environmental
+protection organization, or government institution, regardless of the
+source of funding or obligations resulting from the funding.
+
+When distributing the software, pass on the terms or their URL and any
+Required Notice lines supplied by the licensor. The patent license covers
+claims the licensor can license or becomes able to license that you would
+infringe by using the software. The Patent Defense clause applies.
+
+For separate commercial software terms, open a non-confidential request
+to connect at https://github.com/btw-research/network-motifs/issues.
+The issue is public. Keep private information out of it.
+
+Writing
+
+The original prose and measured results are available under Creative Commons
+Attribution 4.0 International (CC BY 4.0). You may share and adapt it,
+including commercially. Credit Nick Oak, retain the supplied attribution
+and license information, link to the source and license, and indicate any
+changes. Code snippets remain under the software terms above.
+
+Source  https://github.com/btw-research/network-motifs
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Prior work and dependencies
+
+The moment definitions and serial subsampling conventions follow
+Mingyu Qi, Chen-Wei Hua, Tianxi Li and Wen Zhou, Multivariate Inference
+of Network Moments by Subsampling, https://arxiv.org/abs/2409.01599,
+and their R package netsubsamp 1.0.0, available separately under GPL-3
+at https://cran.r-project.org/package=netsubsamp. This project implements
+the counts independently and does not distribute their software.
+
+These grants cover only rights held by the licensor. Existing rights
+and prior grants remain intact. The cited work and third-party materials
+retain their own terms. R, Matrix, Lean and the C++ toolchain are
+separate dependencies under their own licenses. No third-party packages,
+patches or data sets are included.

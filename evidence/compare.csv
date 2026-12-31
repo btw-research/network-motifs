@@ -1,0 +1,17 @@
+seed,graph,vertices,size,draws,repeated,edgeless,reference_star_missing,same_rng
+774898,empty,6,4,5,4,5,0,TRUE
+774898,complete,218,216,5,4,0,0,TRUE
+774898,complete,218,217,3,2,0,3,TRUE
+774898,dense,238,3,59,56,35,0,TRUE
+774898,dense,238,9,51,21,0,0,TRUE
+774898,dense,238,217,4,0,0,4,TRUE
+774898,sparse,238,33,95,0,0,0,TRUE
+774898,sparse,238,223,4,0,0,4,TRUE
+893271,empty,6,4,5,4,5,0,TRUE
+893271,complete,218,216,5,4,0,0,TRUE
+893271,complete,218,217,3,2,0,3,TRUE
+893271,dense,238,3,59,56,37,0,TRUE
+893271,dense,238,9,51,24,0,0,TRUE
+893271,dense,238,217,4,0,0,4,TRUE
+893271,sparse,238,33,95,0,0,0,TRUE
+893271,sparse,238,223,4,0,0,4,TRUE
